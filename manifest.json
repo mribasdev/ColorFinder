@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "ColorFinder — ZenyTech",
+  "version": "1.1.0",
+  "description": "Encontre, capture, salve e copie cores visíveis na tela. Pipeta de cor profissional, histórico e favoritos — 100% local.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "ColorFinder — Encontrar uma cor (Alt+Shift+P)",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "options_page": "options/options.html",
+  "commands": {
+    "pick-color": {
+      "suggested_key": { "default": "Alt+Shift+P" },
+      "description": "Ativar a pipeta de cor na página atual"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
