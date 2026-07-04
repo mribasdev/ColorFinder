@@ -1,0 +1,7 @@
+# estado local de ferramentas
+.claude/
+
+# sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
