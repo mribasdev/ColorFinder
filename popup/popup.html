@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>ColorFinder — ZenyTech</title>
+  <link rel="stylesheet" href="../assets/base.css" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img src="../icons/logo.svg" alt="" class="brand-logo" />
+      <h1>ColorFinder</h1>
+    </div>
+    <div class="header-actions">
+      <button id="open-history" class="icon-btn" title="Histórico completo" aria-label="Histórico completo"></button>
+      <button id="open-options" class="icon-btn" title="Configurações" aria-label="Configurações"></button>
+    </div>
+  </header>
+
+  <button id="pick" class="btn btn-primary cta">Encontrar uma cor</button>
+  <p class="hint"><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> ativa a pipeta</p>
+
+  <div id="error" class="banner hidden"></div>
+
+  <section class="recent">
+    <h2 class="section-label">Recentes</h2>
+    <div id="recent-list" class="recent-list"></div>
+    <div id="empty" class="empty" hidden>
+      <div class="empty-glyph"><img src="../icons/logo.svg" alt="" /></div>
+      <p>Nenhuma cor capturada ainda.<br />Clique em “Encontrar uma cor” e depois em qualquer cor da tela.</p>
+    </div>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
