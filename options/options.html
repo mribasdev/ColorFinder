@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Configurações — ColorFinder</title>
+  <link rel="stylesheet" href="../assets/base.css" />
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="page-header">
+      <div class="brand">
+        <img src="../icons/logo.svg" alt="" class="brand-logo" />
+        <h1>ColorFinder <span class="page-title">· Configurações</span></h1>
+      </div>
+      <button id="open-history" class="btn">Ver histórico</button>
+    </header>
+
+    <section class="card section">
+      <h2>Preferências</h2>
+      <div class="setting">
+        <div>
+          <label for="default-format">Formato padrão de cópia</label>
+          <p>Usado para novas cores capturadas.</p>
+        </div>
+        <select id="default-format">
+          <option value="hex">HEX</option>
+          <option value="rgb">RGB</option>
+          <option value="hsl">HSL</option>
+        </select>
+      </div>
+      <div class="setting">
+        <div>
+          <label for="history-limit">Limite do histórico</label>
+          <p>Cores mais antigas são removidas ao passar do limite.</p>
+        </div>
+        <select id="history-limit">
+          <option value="30">30 cores</option>
+          <option value="50">50 cores</option>
+          <option value="100">100 cores</option>
+        </select>
+      </div>
+      <div class="setting">
+        <div>
+          <label for="protect-favorites">Favoritos fixos</label>
+          <p>Cores favoritas nunca são removidas automaticamente.</p>
+        </div>
+        <input type="checkbox" id="protect-favorites" class="switch" />
+      </div>
+      <div class="setting">
+        <div>
+          <label for="show-names">Nome aproximado da cor</label>
+          <p>Exibe um nome amigável (ex.: “Lilás”) junto ao valor.</p>
+        </div>
+        <input type="checkbox" id="show-names" class="switch" />
+      </div>
+    </section>
+
+    <section class="card section">
+      <h2>Atalho de teclado</h2>
+      <p class="card-text">Atalho atual para ativar a pipeta: <strong id="shortcut">—</strong></p>
+      <p class="card-text">
+        Para alterar, abra a página de atalhos do Chrome, encontre
+        <strong>ColorFinder — ZenyTech</strong> e clique no campo ao lado de
+        “Ativar a pipeta de cor”. É só pressionar as teclas que você quer usar.
+      </p>
+      <button id="open-shortcuts" class="btn">Abrir atalhos do Chrome</button>
+    </section>
+
+    <section class="card section">
+      <h2>Exportar e importar</h2>
+      <p class="card-text">Leve sua paleta para onde quiser. A importação valida os dados antes de salvar.</p>
+      <div class="btn-row">
+        <button id="export-json" class="btn">Exportar JSON</button>
+        <button id="export-css" class="btn">Exportar CSS</button>
+        <button id="export-txt" class="btn">Exportar TXT</button>
+        <button id="import" class="btn">Importar JSON…</button>
+        <input type="file" id="import-file" accept=".json,application/json" class="hidden" />
+      </div>
+    </section>
+
+    <section class="card section">
+      <h2>Histórico</h2>
+      <button id="clear-history" class="btn btn-danger">Limpar todo o histórico…</button>
+    </section>
+
+    <section class="card section">
+      <h2>Privacidade</h2>
+      <ul class="privacy">
+        <li>Todas as cores ficam salvas <strong>apenas no seu navegador</strong>.</li>
+        <li>Nada é enviado para servidores externos. Sem analytics, sem rastreamento.</li>
+        <li>Só os valores das cores são salvos — nunca imagens da tela, senhas ou dados pessoais.</li>
+        <li>Permissões: <kbd>storage</kbd> (salvar cores), <kbd>activeTab</kbd> e <kbd>scripting</kbd>
+          (abrir a pipeta na aba atual, só quando você pede).</li>
+        <li>Limitação do navegador: a pipeta não funciona em páginas internas do Chrome
+          (<kbd>chrome://</kbd>), na Chrome Web Store e em telas protegidas.</li>
+      </ul>
+    </section>
+
+    <footer class="footer">ColorFinder v1.1.0 — ZenyTech</footer>
+  </div>
+
+  <script type="module" src="options.js"></script>
+</body>
+</html>
