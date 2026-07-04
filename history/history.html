@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Histórico — ColorFinder</title>
+  <link rel="stylesheet" href="../assets/base.css" />
+  <link rel="stylesheet" href="history.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="page-header">
+      <div class="brand">
+        <img src="../icons/logo.svg" alt="" class="brand-logo" />
+        <h1>ColorFinder <span class="page-title">· Histórico</span></h1>
+      </div>
+      <div class="header-actions">
+        <button id="open-options" class="btn">Configurações</button>
+        <button id="clear-all" class="btn btn-danger">Limpar histórico</button>
+      </div>
+    </header>
+
+    <div class="toolbar card">
+      <input id="search" type="search" placeholder="Buscar por HEX, RGB, HSL ou nome…" />
+      <select id="domain-filter" title="Filtrar por site">
+        <option value="">Todos os sites</option>
+      </select>
+      <label class="fav-filter">
+        <input id="fav-filter" type="checkbox" />
+        <span>Só favoritos</span>
+      </label>
+      <div class="view-toggle" role="group" aria-label="Modo de exibição">
+        <button id="view-list" class="active">Lista</button>
+        <button id="view-grid">Grade</button>
+      </div>
+    </div>
+
+    <div id="count" class="count"></div>
+
+    <div id="list" class="list"></div>
+    <div id="grid" class="grid hidden"></div>
+
+    <div id="empty" class="empty hidden">
+      <div class="empty-glyph"><img src="../icons/logo.svg" alt="" /></div>
+      <h2>Nada por aqui</h2>
+      <p id="empty-msg">Capture sua primeira cor pelo popup da extensão ou com o atalho de teclado.</p>
+    </div>
+  </div>
+
+  <script type="module" src="history.js"></script>
+</body>
+</html>
